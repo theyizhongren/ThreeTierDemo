@@ -1,0 +1,9 @@
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.Common\bin\Debug\ThreeTierDemo.Common.dll
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.Common\bin\Debug\ThreeTierDemo.Common.pdb
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.Common\bin\Debug\ThreeTierDemo.Model.dll
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.Common\bin\Debug\ThreeTierDemo.Model.pdb
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.Common\obj\Debug\ThreeTierDemo.Common.csproj.AssemblyReference.cache
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.Common\obj\Debug\ThreeTierDemo.Common.csproj.CoreCompileInputs.cache
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.Common\obj\Debug\ThreeTierDemo.Common.csproj.CopyComplete
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.Common\obj\Debug\ThreeTierDemo.Common.dll
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.Common\obj\Debug\ThreeTierDemo.Common.pdb

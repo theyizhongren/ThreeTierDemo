@@ -1,0 +1,13 @@
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\bin\Debug\ThreeTierDemo.BLL.dll
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\bin\Debug\ThreeTierDemo.BLL.pdb
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\bin\Debug\ThreeTierDemo.DAL.dll
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\bin\Debug\ThreeTierDemo.Model.dll
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\bin\Debug\ThreeTierDemo.Common.dll
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\bin\Debug\ThreeTierDemo.DAL.pdb
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\bin\Debug\ThreeTierDemo.Model.pdb
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\bin\Debug\ThreeTierDemo.Common.pdb
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\obj\Debug\ThreeTierDemo.BLL.csproj.AssemblyReference.cache
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\obj\Debug\ThreeTierDemo.BLL.csproj.CoreCompileInputs.cache
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\obj\Debug\ThreeTierDemo.BLL.csproj.CopyComplete
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\obj\Debug\ThreeTierDemo.BLL.dll
+D:\Desktop\新建文件夹 (3)\ThreeTierDemo.BLL\obj\Debug\ThreeTierDemo.BLL.pdb
